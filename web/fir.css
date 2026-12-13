@@ -1,11 +1,8 @@
 /*! Copyright (c) 2016 Tony Kuzub, contributor and maintainer (i@like.audio). Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca). */
-/* M404F: the two-line red screen and the IMPORT key (a white key of the kit's look, M404F.ts);
-   M418: the samples screens (Crossover.WBSps.ca M418.ts), dark while their way is not used */
+/* M404F: the two-line red screen and the IMPORT key (a white key of the kit's look, M404F.ts) */
 .fir-screen { display: flex; flex-direction: column; gap: 3px; }
 .fir-import { width: 100%; border: 0; border-radius: 2px; padding: 0.35em 0; cursor: pointer; touch-action: none;
   font: 700 0.55em/1 'Helvetica Neue', Helvetica, Arial, sans-serif; letter-spacing: 0.04em;
   background: linear-gradient(#f4f5f2, #c9ccc6); color: #15171a;
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7), 0 1px 2px rgba(0, 0, 0, 0.6); }
 .fir-import:active { transform: translateY(1px); }
-.xov-smp.xov-off { opacity: 0.35; }
-.peq-curve.xov-curve { aspect-ratio: 200 / 40; }
