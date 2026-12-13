@@ -1,0 +1,18 @@
+# Copyright (c) 2016 Tony Kuzub, contributor and maintainer (i@like.audio). Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca).
+# The M404F FIR Filter's DSP: up to 16384 taps, imported (text or WAV) or designed (linear-phase windowed-sinc high
+# or low pass), run by uniformly partitioned overlap-save convolution (rustfft, as Plugin-Core's AEC-1). Its own
+# workspace: Ward-Beck-Plugin-Core inserts take it by git URL (WBSps.ca/.cargo/config.toml points it at the Tap's clone).
+#   cargo test --release     (in this folder)
+[package]
+name = "wbs-fir-filter"
+version = "26.12.13"
+edition = "2021"
+license = "Apache-2.0"
+description = "Ward-Beck M404F FIR Filter: up to 16384 taps (text / WAV import, linear-phase windowed-sinc designer), partitioned overlap-save"
+publish = false
+
+[workspace]
+
+[dependencies]
+serde_json = "1"
+rustfft = "6.4"
