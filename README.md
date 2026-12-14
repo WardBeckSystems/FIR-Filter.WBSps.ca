@@ -1,6 +1,6 @@
 # FIR-Filter.WBSps.ca
 
-The **M404F FIR Filter** of the Ward-Beck XTM (MONITORING → CROSSOVER, before the crossovers; one module wide): any
+The **M404F FIR Filter** of the Ward-Beck XTM (PROCESSING → FILTERS, rack 5; one module wide; it stood in MONITORING → CROSSOVER until 2026-12-13): any
 finite impulse response up to 16384 taps on a flow (1 … 64 channels), run by the
 [Ward-Beck Audio Tap](https://github.com/WardBeckSystems/Ward-Beck-Audio-Tap). From the DSP Modules Audit of
 2026-12-13 (2026\|59), issue [XTM.WBSps.ca#143](https://github.com/WardBeckSystems/XTM.WBSps.ca/issues/143) (was FIR).

@@ -1,6 +1,6 @@
 {
   "views": [
-    {"view": "crossover", "minModules": 4, "models": ["M404F"]}
+    {"view": "filters", "minModules": 10, "models": ["M404F"]}
   ],
   "api": [
     {"path": "/api/racks", "keys": ["modules", "racks"]}

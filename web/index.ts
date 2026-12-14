@@ -1,7 +1,7 @@
 /*! Copyright (c) 2016 Tony Kuzub, contributor and maintainer (i@like.audio). Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca). */
 /**
- * The M404F FIR Filter's face (M404F.ts). It stands in MONITORING → CROSSOVER, before the crossovers (the room, then
- * the split), which Crossover.WBSps.ca assembles (issue #143: "Face in Monitor area").
+ * The M404F FIR Filter's face (M404F.ts). It stands in PROCESSING → FILTERS, rack 5 (user, 2026-12-13: "this should
+ * be in the filters"); the XTM shell's src/views/filters-view.ts assembles the rack.
  *
  * Why its own repo: every module its own repo, face and DSP together (user, 2026-12-13: "each deserves its own repo").
  */
