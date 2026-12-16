@@ -24,7 +24,7 @@ node tools/module-test.mjs FIR-Filter.WBSps.ca
 
 ## By hand
 
-Start the Audio Tap and open the XTM, PROCESSING → FILTERS (rack 5).
+Start the Audio Tap and open the XTM, PROCESSING → FILTERS (bucket 5).
 
 1. On the M404F pick a flow on the RECEIVER (the screw below the module); `<source>.Filtered` appears.
 2. TYPE HP, FREQ 80, TAPS 4095: the screen says HP 4095 over LAT 5.33.
