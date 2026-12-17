@@ -1,9 +1,9 @@
-# FIR-Filter.WBSps.ca
+# M404F-FIR-Filter.WBSps.ca
 
 <!-- made:top -->
 | Module | What it does | Live module | Archive document | Core code |
 |---|---|---|---|---|
-| **M404F FIR Filter** | ANY FIR FILTER UP TO 16384 TAPS | [#filters-5](https://xtm.wbsps.ca/#filters-5) | new; from [M404](https://github.com/WardBeckSystems/MODULES.FILTERS.M404-Equalizer) | [wbs-fir-filter](https://github.com/WardBeckSystems/FIR-Filter.WBSps.ca/tree/main/rust/src) |
+| **M404F FIR Filter** | ANY FIR FILTER UP TO 16384 TAPS | [#filters-5](https://xtm.wbsps.ca/#filters-5) | new; from [M404](https://github.com/WardBeckSystems/MODULES.FILTERS.M404-Equalizer) | [wbs-fir-filter](https://github.com/WardBeckSystems/M404F-FIR-Filter.WBSps.ca/tree/main/rust/src) |
 <!-- /made:top -->
 
 The **M404F FIR Filter** of the Ward-Beck XTM (PROCESSING → FILTERS, bucket 5; one module wide): any
@@ -153,7 +153,7 @@ All of them, with their values now: `GET /api/params`.
 <!-- made:hooks -->
 ### DSP and engine
 
-Crate [`wbs-fir-filter`](https://github.com/WardBeckSystems/FIR-Filter.WBSps.ca/tree/main/rust/src). `M404F::latency` gives the latency. Latency: one block (256 samples) more than the filter's own delay; `meters` reports both (a designed filter's own delay: (taps − 1) / 2, the linear phase).
+Crate [`wbs-fir-filter`](https://github.com/WardBeckSystems/M404F-FIR-Filter.WBSps.ca/tree/main/rust/src). `M404F::latency` gives the latency. Latency: one block (256 samples) more than the filter's own delay; `meters` reports both (a designed filter's own delay: (taps − 1) / 2, the linear phase).
 
 | Public item | What it does |
 |---|---|
@@ -196,7 +196,7 @@ In `Cargo.toml`:
 
 ```toml
 [dependencies]
-wbs-fir-filter = { git = "https://github.com/WardBeckSystems/FIR-Filter.WBSps.ca" }
+wbs-fir-filter = { git = "https://github.com/WardBeckSystems/M404F-FIR-Filter.WBSps.ca" }
 ```
 
 The example [rust/examples/use_it.rs](rust/examples/use_it.rs):

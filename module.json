@@ -7,7 +7,7 @@
       "view": "filters",
       "archive": null,
       "from": "M404",
-      "core": { "repo": "WardBeckSystems/FIR-Filter.WBSps.ca", "path": "rust/src", "crate": "wbs-fir-filter" },
+      "core": { "repo": "WardBeckSystems/M404F-FIR-Filter.WBSps.ca", "path": "rust/src", "crate": "wbs-fir-filter" },
       "engine": { "plugin": "racks", "device": "M404F.*" },
       "io": { "in": "audio", "out": "audio" },
       "guide": [
