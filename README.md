@@ -74,7 +74,7 @@ Out flow `<source>.Filtered`.
 | M404F | in | any MXL flow (RECEIVER) | 1 … 64 | the rate of the flow |
 | M404F | out | `wbs-rack-m404f`, named `<source>.Filtered` | as the input | as the input |
 
-Control by a protocol: each line of [Parameters](#parameters) has the same path in NMOS IS-12, NMOS IS-07 (a tally), Ember+ and SMPTE ST 2138. By RPC, `racks/m404f/hz` is `GetRacksM404fHz` and `SetRacksM404fHz`.
+Control by a protocol: each line of [Parameters](#parameters) has the same path in NMOS IS-12, NMOS IS-07 (a tally), Ember+ and SMPTE ST 2138. By RPC, `racks/m404f/hz` is `GetRacksM404fHz` and `SetRacksM404fHz`; by OSC, the address `/racks/m404f/hz`.
 <!-- /made:io -->
 
 ## API
