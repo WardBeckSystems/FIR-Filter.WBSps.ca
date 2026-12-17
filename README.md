@@ -39,13 +39,13 @@ Hold the model number M404F for 0.6 s: the board opens.
 <!-- made:use -->
 Open the XTM at [#filters-5](https://xtm.wbsps.ca/#filters-5). The [Ward-Beck Audio Tap](https://github.com/WardBeckSystems/Ward-Beck-Audio-Tap) must run on the same computer.
 
-1. PUSH the bottom screw to open RECEIVER.
-2. PICK the source at RECEIVER.
+1. PUSH the bottom screw. PICK the source.
+2. PUSH the screw again to close it.
 3. PUSH FIR until its lamp lights.
 4. SET TYPE to LP or HP.
 5. TURN FREQ to the cut-off frequency.
 6. TURN TAPS up for a steeper cut.
-7. LISTEN: the highs or the lows go.
+7. LISTEN at an M470W: PICK the .Filtered flow.
 <!-- /made:use -->
 
 To run your own coefficients, PUSH IMPORT and pick a text or WAV file. TYPE goes to IMP, and the screen shows the name of
