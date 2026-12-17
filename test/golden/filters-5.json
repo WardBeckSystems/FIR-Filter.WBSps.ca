@@ -3,9 +3,9 @@
   "modules": [
     {
       "model": "M404F",
-      "keys": 3,
+      "keys": 2,
       "lit": [
-        2
+        1
       ],
       "dm": [
         "LP 0",
