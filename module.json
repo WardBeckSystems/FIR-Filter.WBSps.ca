@@ -1,0 +1,24 @@
+{
+  "modules": [
+    {
+      "model": "M404F",
+      "name": "FIR Filter",
+      "does": "ANY FIR FILTER UP TO 16384 TAPS",
+      "view": "filters",
+      "archive": null,
+      "from": "M404",
+      "core": { "repo": "WardBeckSystems/FIR-Filter.WBSps.ca", "path": "rust/src", "crate": "wbs-fir-filter" },
+      "engine": { "plugin": "racks", "device": "M404F.*" },
+      "io": { "in": "audio", "out": "audio" },
+      "guide": [
+        "PUSH the bottom screw to open RECEIVER.",
+        "PICK the source at RECEIVER.",
+        "PUSH FIR until its lamp lights.",
+        "SET TYPE to LP or HP.",
+        "TURN FREQ to the cut-off frequency.",
+        "TURN TAPS up for a steeper cut.",
+        "LISTEN: the highs or the lows go."
+      ]
+    }
+  ]
+}

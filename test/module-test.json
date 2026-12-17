@@ -1,6 +1,6 @@
 {
   "views": [
-    {"view": "filters", "minModules": 10, "models": ["M404F"]}
+    {"view": "filters", "tab": 5, "minModules": 1, "models": ["M404F"]}
   ],
   "api": [
     {"path": "/api/racks", "keys": ["modules", "racks"]}

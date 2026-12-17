@@ -36,8 +36,11 @@ const MAX_CH: usize = 64;
 /// What the coefficients come from.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Kind {
+    /// The designer's low pass.
     LowPass,
+    /// The designer's high pass.
     HighPass,
+    /// The imported coefficients.
     Import,
 }
 
@@ -105,11 +108,17 @@ struct Chan {
 
 /// The M404F FIR Filter.
 pub struct M404F {
+    /// IN: false is straight through, with no latency.
     pub on: bool,
+    /// What the coefficients come from.
     pub kind: Kind,
+    /// The designer's cut-off (−6 dB), Hz.
     pub hz: f64,
+    /// The designer's length, taps (odd).
     pub taps: usize,
+    /// The designer's Kaiser window, β 0 … 14.
     pub beta: f64,
+    /// The gain on the coefficients, −24 … +24 dB.
     pub gain_db: f64,
     /// the imported coefficients (kept as given; `kind` Import runs them)
     imported: Vec<f64>,
